@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SF・ファンタジイ セール本案内</title>
+<meta name="claude:search" content="早川書房の電子書籍セール第1弾「SF・ファンタジイ」から36作品を紹介する、ネタバレなしの読書ガイド。ジャンルの絞り込み、検索、価格順の並べ替えができる。朱色と濃い紫の、レトロなSFポスター風のページ。ブックガイド、本の紹介ページ、セール一覧。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf5,#1b0f26);--ink:light-dark(#241331,#fbeee6);--soft:light-dark(#66566f,#c6b3c9);--line:light-dark(#e6d8d6,#43304f);--hot:light-dark(#c8331a,#ff8a70);--mint:light-dark(#c3eadf,#1f4b4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Dela Gothic One","Hiragino Sans",sans-serif;font-weight:400;line-height:1.25;margin:0}
+p{margin:0}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:#f4573c;color:#241331;position:relative;overflow:hidden}
+.hero .in{padding-top:clamp(28px,5vw,56px);position:relative}
+.hero h1{font-size:clamp(32px,6vw,52px)}
+.hero p{max-width:34em;margin-top:14px;font-weight:500;font-size:17px}
+.hero svg{display:block;width:100%;height:clamp(170px,27vw,330px);margin-top:4px}
+</style>
+<header class="hero">
+<div class="in">
+<h1>SF・ファンタジイ<br>36作品の案内</h1>
+<p>早川書房の電子書籍セール第1弾から、電ファミニコゲーマーの記事に載った作品をネタバレなしで紹介します。セールは12月24日まで。価格は12月22日時点のAmazonのものです。</p>
+</div>
+<svg viewBox="0 0 1240 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd977"/><stop offset="1" stop-color="#ffa257"/></linearGradient><clipPath id="sc"><circle cx="830" cy="225" r="205"/></clipPath></defs>
+<circle cx="830" cy="225" r="205" fill="url(#sun)"/>
+<g clip-path="url(#sc)" fill="#f4573c" opacity=".45"><rect x="600" y="150" width="460" height="8"/><rect x="600" y="184" width="460" height="13"/><rect x="600" y="224" width="460" height="19"/></g>
+<circle cx="250" cy="72" r="30" fill="#c3eadf"/><path d="M250 42a30 30 0 0 1 0 60a38 38 0 0 0 0-60" fill="#7cc4b4"/>
+<path d="M0 262Q310 205 640 250T1240 228V330H0Z" fill="#b93226"/>
+<g id="spines"></g>
+<path d="M0 312Q620 288 1240 312V330H0Z" fill="#241331"/>
+</svg>
+</header>
+
+<style>
+.tools{border-bottom:1px solid var(--line);padding-block:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row+.row{margin-top:12px}
+button,select,input{font:inherit;color:inherit;min-height:44px;border:1.5px solid var(--ink);border-radius:4px;background:var(--bg);padding:6px 14px}
+button{cursor:pointer;font-weight:700;font-size:15px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input{flex:1 1 220px;max-width:380px}
+#n{font-weight:700}
+.start{background:var(--mint)}
+.start .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px;padding-block:22px}
+.start a{font-weight:700;text-underline-offset:4px;display:inline-block;padding-block:4px}
+.start p{font-size:15px;line-height:1.6}
+@media(max-width:640px){.start .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="start" aria-label="最初の1冊の選び方">
+<div class="in">
+<p>SFが初めてなら<br><a href="#hailmary">プロジェクト・ヘイル・メアリー</a></p>
+<p>ゲームが好きなら<br><a href="#carl">冒険者カールの地球ダンジョン 1</a></p>
+<p>短く安く試すなら<br><a href="#nightfall">夜来たる（358円）</a></p>
+</div>
+</section>
+<section class="tools in" aria-label="絞り込み">
+<div class="row" id="cats"></div>
+<div class="row">
+<input id="q" type="search" placeholder="作品名・著者・言葉で探す" aria-label="作品を検索">
+<select id="sort" aria-label="並び順"><option value="g">ジャンル順</option><option value="p">合計価格が安い順</option><option value="o">割引率が高い順</option></select>
+<span id="n" role="status"></span>
+</div>
+</section>
+
+<style>
+main{padding-block:12px 56px}
+main h2{font-size:clamp(23px,3.2vw,32px);margin:40px 0 6px}
+.lead{color:var(--soft);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+article{display:grid;grid-template-columns:148px minmax(0,1fr);gap:4px 22px;padding-block:28px;border-top:1px solid var(--line);align-content:start}
+.art{grid-row:1/3;align-self:start;display:block;width:100%;height:auto;border-radius:3px}
+a.art img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 1px 6px #0004}a.art .alt{display:none;width:100%;height:auto;border-radius:3px}a.art.ng img{display:none}a.art.ng .alt{display:block}
+h3{font-size:20px;line-height:1.4;margin:0;font-weight:700;text-wrap:balance}
+.by{color:var(--soft);font-size:14px}
+.tx p{margin-top:8px}
+.for{font-weight:700}
+.note{font-size:14.5px;color:var(--soft)}
+.pr{display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline;margin-top:10px}
+.pr b{font-size:24px;color:var(--hot);line-height:1.4}
+.pr span{font-size:14px;color:var(--soft)}
+.buy{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+.none{padding:40px 0}
+@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){article{grid-template-columns:96px minmax(0,1fr);gap:4px 16px}.art{grid-row:1}.hd{align-self:center}.tx{grid-column:1/-1}}
+footer{background:#241331;color:#fbeee6;padding-block:32px;font-size:14.5px}
+footer p+p,footer details{margin-top:12px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+footer li{margin-block:4px;overflow-wrap:anywhere}
+</style>
+<main class="in" id="list"></main>
+<footer><div class="in">
+<p>表紙画像の提供: Google ブックス。表紙を押すとGoogle ブックスのページが開きます。表紙が見つからない作品と、読み込めなかった作品には、このページ独自のイメージ画を表示しています。</p>
+<p>価格と割引率は変わることがあります。購入前に各ストアで確かめてください。第2弾「ミステリ・ノンフィクション」は12月25日から1月7日、第3弾「文芸・コミック 他」は1月8日から1月21日です。</p>
+<details><summary>参考にしたページ</summary><ul id="src"></ul></details>
+</div></footer>
+
+<script>
+{
+const K='#241331',W='#fff4e8',C='#f4573c',M='#a8e0d1',Y='#ffc94d',B='#3b62d9',P='#ffb3b8',T='#0f7c7a',D='#8f2440';
+const c=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const r=(x,y,w,h,f,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${q}"/>`;
+const p=(d,f)=>`<path d="${d}" fill="${f}"/>`;
+const s=(d,f,w=4)=>`<path d="${d}" fill="none" stroke="${f}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const st=(a,f)=>a.map(([x,y,z=2])=>c(x,y,z,f)).join('');
+const sky=st([[28,30],[60,58,3],[150,26],[176,70,3],[110,40],[34,104],[168,120]],W);
+const cat={w:['海外SF 話題作','ここ数年で話題になった翻訳SF。続きものは読む順番に気をつけて。'],o:['海外SF 古典','SFの定番。1冊で完結するものや短編集が多く、価格も手ごろ。'],j:['国内SF 長編','日本の作家による長編。硬派な近未来ものから青春、コメディまで。'],s:['国内SF 短編集','1編ずつ読める短編集。通学中や寝る前の読書に向く。'],f:['ファンタジー・ミステリ','魔法や怪物の世界と、不思議な事件の物語。']};
+// id, 分類, 題, 著者, 冊数, 元値, 売値, 割引, 紹介, 向く人, 注記, 背景, 絵
+const L=[
+['hailmary','w','プロジェクト・ヘイル・メアリー 上・下','アンディ・ウィアー',2,1650,825,50,'見知らぬ部屋で目を覚ました男は、自分の名前も、なぜそこにいるのかも思い出せない。頼れるのは、体が覚えている科学の知識だけ。実験と計算で状況を一つずつ確かめるうちに、自分が背負った役目の大きさが見えてくる。科学の話はかみくだいて語られ、ユーモアも多いので、理系が苦手でも読み進めやすい。','謎解きが好きな人、SFを初めて読む人','驚きの多い作品なので、あらすじや予告を見ずに読むのがおすすめ。',B,sky+p('M84 70h32v50l42 78q6 14-10 14H52q-16 0-10-14l42-78Z',W)+p('M66 154h68l24 44q6 14-10 14H52q-16 0-10-14Z',Y)+r(78,62,44,12,W,4)+c(88,184,8,C)+c(116,172,5,C)+c(108,196,4,W)],
+['santai1','w','三体','劉慈欣',1,1595,798,50,'世界の一流科学者が次々と不可解な死をとげ、ナノテク研究者の汪淼は調査に巻き込まれる。手がかりをたどった先にあったのは、異様な世界を舞台にしたVRゲーム「三体」。文化大革命の時代に始まる過去の物語と、現代の謎が少しずつ結びつき、話は想像を超える規模へふくらんでいく。','大きなスケールの謎を追いたい人','全3部作の1作目。シリーズはここから。',K,c(66,84,34,C)+c(138,62,20,Y)+c(128,140,27,W)+s('M20 150Q60 10 140 36T170 190',P,2)+s('M30 60Q190 40 170 130T50 180',M,2)+p('M0 205Q100 180 200 205V240H0Z',D)],
+['santai2','w','三体2 黒暗森林 上・下','劉慈欣',2,1430,715,50,'前作で危機の正体を知った人類が、長い時間をかけた備えを始める。力の差は圧倒的で、正面からでは勝ち目がない。そこで選ばれた者たちが、だまし合いと読み合いの頭脳戦に挑む。前作より人間どうしの駆け引きが濃く、終盤へ向けて伏線がまとまっていく構成が魅力。','頭脳戦や心理戦が好きな人','『三体』の続編。必ず1作目の後に。',T,p('M0 0h200v240H0Z','#0b3f46')+[20,52,88,122,158,186].map((x,i)=>r(x-6,0,12+i%3*4,240,i%2?'#062a31':'#0f5a5e')).join('')+c(72,128,5,Y)+c(86,128,5,Y)+c(140,92,3,W)+c(149,92,3,W)+p('M0 214Q100 196 200 214V240H0Z','#041d24')],
+['santai3','w','三体3 死神永生 上・下','劉慈欣',2,1650,825,50,'三部作の完結編。一人の女性エンジニアの選択を軸に、物語の時間も空間も、これまでとは比べものにならない規模へ広がる。科学の発想を次々とくり出しながら、文明とは何か、人の優しさは世界に何をもたらすのかを問いかける。読み終えたあと、しばらくぼうっとしてしまうタイプの大作。','シリーズの行き着く先を見届けたい人','『三体2 黒暗森林』の続編。',D,sky+[92,74,56,38,20].map((q,i)=>c(100,128,q,[C,'#f98a62',Y,W,K][i])).join('')],
+['santai0','w','三体0 球状閃電','劉慈欣',1,1430,715,50,'少年の日、目の前に現れた光の玉が、両親の命を奪った。自然現象「球電」に取りつかれて研究者になった主人公は、兵器への利用を目指す若い女性軍人と出会う。謎の正体を追う興奮と、発見が武器に変わっていく怖さが並んで進む、研究者たちの物語。','科学者が謎を解く話が好きな人','『三体』の前日譚とされるが、これだけでも読める。',Y,p('M0 190Q100 160 200 190V240H0Z',K)+c(100,104,58,W)+c(100,104,42,'#cfe6ff')+c(100,104,24,B)+s('M100 46l-12 26 20 6-14 28M158 104l-26-8-6 20-26-10M58 146l20-16 10 16 18-18',C,4)],
+['antimeme','w','反ミーム部門は存在しない','qntm',1,1760,1232,30,'世の中には、見ても記録しても、その存在を忘れさせてしまうものがある。そんな怪異を専門に扱う秘密部署の職員たちは、自分が何と戦っているのかさえ覚えていられない。記憶が当てにならないなかで、どうやって敵に気づき、対抗するのか。発想の面白さと、じわじわ来る怖さをあわせ持つSFホラー。','SCP財団や『ブラック・ミラー』が好きな人','ネット企画「SCP財団」から生まれた物語がもと。',W,r(40,34,120,172,P,3)+[58,78,98,118,138,158].map((y,i)=>r(56,y,i%2?70:88,8,K)).join('')+r(56,98,88,28,C)+c(112,152,38,W)+s('M140 180l24 26',K,9)+`<circle cx="112" cy="152" r="38" fill="none" stroke="${K}" stroke-width="7"/>`],
+['carl','w','冒険者カールの地球ダンジョン 1','マット・ディニマン',1,1650,825,50,'宇宙人の襲来で地上の建物が一瞬で消え、生き残った人々は巨大な地下ダンジョンへ。元沿岸警備隊員のカールは、元カノの高飛車な飼い猫と一緒に攻略へ乗り出す。しかもその様子は銀河中に中継され、人気が生死を分ける。レベル、アイテム、わな、フォロワー数と、ゲームの楽しさを詰め込んだドタバタ冒険劇。','RPGやデスゲームもの、猫が好きな人','続きの2巻も出ている。流血や下品な笑いは多め。',C,r(0,0,200,240,'#c93a2a')+[0,1,2,3,4].map(i=>r(20+i*17,70+i*30,160-i*34,30,i%2?K:D)).join('')+p('M66 70l6-26 14 14h28l14-14 6 26Z',Y)+c(88,62,3,K)+c(112,62,3,K)+r(84,190,32,30,Y)+p('M92 220v-14a8 8 0 0 1 16 0v14Z',K)],
+['redwoman','w','鋼鉄紅女','シーラン・ジェイ・ジャオ',1,1650,825,50,'異形の敵から人類を守るのは、男女一組で動かす巨大兵器。だが、同乗する女性の多くは男性パイロットの力に耐えられず命を落とす。姉をその仕組みに奪われた則天は、復讐のために自らパイロットへ志願する。中国史の人物名や伝説をちりばめた世界で、理不尽な決まりを力ずくで壊していく主人公の勢いがすごい。','ロボットもの、強い主人公が好きな人','続編のあるシリーズの1作目。',D,p('M100 24 160 62V126L100 206 40 126V62Z',C)+p('M100 24V206L40 126V62Z','#d23f2b')+p('M58 82 92 98v14L58 100ZM142 82l-34 16v14l34-12Z',Y)+p('M80 146h40l-20 26Z',K)+s('M40 62 18 24M160 62l22-38',Y,8)],
+
+['childhood','o','幼年期の終り','アーサー・C・クラーク',1,1540,770,50,'ある日、世界の大都市の上空に巨大な宇宙船が現れる。圧倒的な技術を持つ来訪者「オーバーロード」は、姿を見せないまま人類を導き、戦争や貧困のない時代をもたらした。だが、彼らは何のためにやって来たのか。静かな語り口のまま、人類の行く末という大きな問いへ進む、ファーストコンタクトものの代表作。','余韻の残る名作を読みたい人','国内長編の『地球壮年期の終わり』は、この作品をもじった題名。',M,p('M14 84Q100 20 186 84Q100 118 14 84Z',K)+p('M54 70Q100 30 146 70Z',T)+[50,76,100,124,150].map(x=>c(x,86,5,Y)).join('')+[[14,40],[42,64],[70,48],[96,78],[126,54],[156,70]].map(([x,h],i)=>r(x,240-h,26,h,i%2?T:'#2a9a90')).join('')],
+['sheep','o','アンドロイドは電気羊の夢を見るか？','フィリップ・K・ディック',1,1430,715,50,'大戦の灰が降り続く地球では、本物の動物を飼うことが豊かさのあかし。機械仕掛けの羊しか持てない賞金稼ぎのリックは、火星から逃げてきたアンドロイドを狩る仕事を引き受ける。見た目では人間と区別がつかない相手と向き合ううちに、人間らしさとは何かが揺らいでいく。','AIと人間の違いに興味がある人','映画『ブレードランナー』の原作。映画とは雰囲気がかなり違う。',T,[[70,104],[100,92],[130,104],[78,132],[122,132],[100,122]].map(([x,y])=>c(x,y,28,W)).join('')+r(74,152,10,40,K)+r(116,152,10,40,K)+p('M136 92h34v34q-17 14-34 0Z',K)+c(156,106,4,C)+s('M64 118q-24 10-30 50t-34 30',Y,5)+r(90,108,22,18,Y,3)+r(95,113,12,4,K)],
+['summer','o','夏への扉〔新版〕','ロバート・A・ハインライン',1,1320,660,50,'発明家のダンは、信じていた恋人と親友に裏切られ、会社も発明も失ってしまう。残ったのは、冬になると「夏へ通じる扉」を探し回る愛猫ピートだけ。失意のダンは、未来で目覚める冷凍睡眠に引かれていく。テンポのよい展開と前向きな読後感で、長く読みつがれてきた一冊。','猫好き、明るい気持ちで読み終えたい人','1冊で完結。古典SFの入口に向く。','#cfe3f5',r(58,38,84,164,Y)+p('M58 38l-24 14v164l24-14Z','#7b4b3a')+c(100,92,20,C)+p('M58 160q42-24 84 0v42H58Z','#4aa56b')+p('M0 202h200v38H0Z',W)+p('M88 214q0-24 14-24t14 24ZM93 194l2-14 7 8 7-8 2 14Z',K)],
+['foundation','o','ファウンデーション 銀河帝国興亡史','アイザック・アシモフ',1,772,550,29,'一万年以上続いた銀河帝国は、まもなく滅びる。人類全体の動きを数学で予測する学者セルダンはそう見抜き、来たるべき暗黒時代を短くするための計画を始める。舞台は銀河の片すみの小さな星。武力ではなく、知恵と交渉で危機を切り抜けていく人々の姿を、時代をまたいで描く。','歴史もの、政治の駆け引きが好きな人','長く続くシリーズの1作目。',K,sky+`<g transform="rotate(-24 100 116)"><ellipse cx="100" cy="116" rx="86" ry="34" fill="${B}"/><ellipse cx="100" cy="116" rx="58" ry="20" fill="${P}"/><ellipse cx="100" cy="116" rx="26" ry="11" fill="${W}"/></g>`+p('M70 214h60l-8-10H78ZM80 204v-26h8v26ZM96 204v-26h8v26ZM112 204v-26h8v26ZM72 178l28-16 28 16Z',Y)],
+['irobot','o','われはロボット〔決定版〕','アイザック・アシモフ',1,1012,715,29,'「人間を傷つけない」「命令に従う」「自分を守る」。この三原則を組み込まれたはずのロボットが、なぜか奇妙な行動をとる。その理由を、ロボット心理学者のキャルヴィン博士たちが筋道立てて解き明かしていく連作短編集。1編ごとに謎と答えがあり、推理小説のように楽しめる。','AIのルール作りに興味がある人、推理好き','ロボットSFの基礎になった一冊。',P,r(52,62,96,84,B,10)+r(66,84,68,26,W,13)+c(84,97,8,K)+c(116,97,8,K)+r(80,124,40,7,W)+r(97,40,6,24,K)+c(100,36,9,C)+r(38,158,124,82,B,12)+c(76,192,9,Y)+c(100,192,9,C)+c(124,192,9,M)],
+['caves','o','鋼鉄都市','アイザック・アシモフ',1,1320,660,50,'人類が巨大なドーム都市で暮らす未来のニューヨーク。宇宙移民の要人が殺され、ロボット嫌いの刑事ベイリが捜査を命じられる。しかも相棒は、人間そっくりのロボットだった。反発しながら手を組む二人のやり取りが楽しく、犯人探しの筋もしっかりした、SFミステリの名作。','刑事もの、でこぼこコンビが好きな人','続きは『はだかの太陽』。',W,p('M10 210a90 130 0 0 1 180 0Z','#c9b9c6')+[[34,70],[58,110],[84,142],[112,120],[138,84]].map(([x,h],i)=>r(x,210-h,24,h,i%2?K:'#4a3560')+r(x+6,220-h,5,8,Y)+r(x+13,238-h,5,8,Y)).join('')+`<path d="M10 210a90 130 0 0 1 180 0" fill="none" stroke="${C}" stroke-width="6"/>`+r(0,208,200,32,C)],
+['sun','o','はだかの太陽〔新訳版〕','アイザック・アシモフ',1,1650,825,50,'前作の活躍を買われた刑事ベイリが、遠い惑星ソラリアへ派遣される。そこでは人々が広大な土地に離れて住み、直接会うことをひどく嫌う。会うはずのない相手を、誰がどうやって殺したのか。屋内暮らしに慣れたベイリが空の下に立つ怖さも読みどころ。リモート時代の今読むと、妙に現実味がある。','変わったルールのある世界の推理を楽しみたい人','『鋼鉄都市』の続編。先に前作を。',Y,c(100,92,54,C)+[0,45,90,135,180,225,270,315].map(a=>`<rect x="96" y="18" width="8" height="14" fill="${C}" transform="rotate(${a} 100 92)"/>`).join('')+p('M0 176Q100 150 200 176V240H0Z','#d98a3a')+r(26,176,24,20,K)+p('M22 176l16-12 16 12Z',K)+r(154,176,20,18,K)+p('M150 176l14-10 14 10Z',K)],
+['nightfall','o','夜来たる','アイザック・アシモフ',1,644,358,44,'いくつもの太陽に照らされ、誰も夜を見たことがない惑星。天文学者たちは、まもなくすべての光が消えると気づく。闇を知らない人々に、そのとき何が起きるのか。短いなかに緊張が高まっていく表題作をはじめ、アシモフの発想の鋭さを味わえる短編集。','短い話で驚きを味わいたい人','今回の36作品で最も安い。',K,sky+c(60,150,32,C)+c(140,140,24,Y)+c(100,96,30,W)+c(106,94,29,K)+p('M0 188Q60 166 110 184T200 176V240H0Z','#4a2a5e')],
+['sally','o','サリーはわが恋人','アイザック・アシモフ',1,742,413,44,'自動車が心を持つようになった未来。引退した車たちが暮らす農場で、管理人は一台一台に名前をつけ、家族のように世話をしている。そこへ、車を金もうけに使おうとする男がやって来る。表題作をはじめ、機械と人の関係や、未来の暮らしのおかしさを描いた短編を収める。','自動運転やAIの話題が好きな人','どの作品から読んでも大丈夫な短編集。',M,p('M0 176h200v64H0Z',K)+p('M22 176v-28q0-12 16-14l26-4 22-30h48l24 32q26 2 26 20v24Z',C)+p('M74 130l18-22h16v22ZM114 108h16l16 22h-32Z',W)+c(58,178,18,W)+c(58,178,8,K)+c(146,178,18,W)+c(146,178,8,K)+c(176,150,6,Y)+p('M100 66c-16-20-34 2 0 22 34-20 16-42 0-22Z',D)],
+
+['mybody','j','マイボディ・オン・ザ・ムーン 上・下','矢野アロウ',2,2420,2178,10,'中国の探査機が月の裏側で見つけたのは、透明なカプセルが並ぶ謎の構造物。その一つひとつに、首のない人体が座った姿で収められていた。誰が、いつ、何のために。映像解析の専門家、脳科学者、VTuberを推す車いすの少女、IT黎明期の実業家。生まれも時代も違う人々を通して、発見に揺れる世界を描く。','『星を継ぐもの』のような謎が好きな人','割引率は10%と控えめ。上巻だけで約500ページある大作。',K,sky+c(100,250,130,'#d9d0cf')+c(60,176,10,'#b9abb0')+c(140,166,14,'#b9abb0')+c(112,206,8,'#b9abb0')+[52,88,124].map(x=>r(x,92,24,52,M,12)+r(x+5,112,14,26,T,6)).join('')],
+['mars','j','火星の女王','小川哲',1,2090,1045,50,'火星への移住が始まって40年。開発は思うように進まず、地球側は撤退へ傾き、火星生まれの人々は反発を強めていた。地球旅行を夢見る少女、宇宙機関の職員、生命を探す研究者、自治警察の警官。四人の視点から、会話に5分以上の遅れが出るほど離れた二つの星の、すれ違いと希望を描く。','社会のしくみまで描くSFが好きな人','NHKの放送100年特集ドラマの原作。',C,c(100,132,76,'#b93226')+p('M30 104q60 26 140-6v18q-70 32-144 4Z','#d8553a')+p('M34 170q66 20 132 0l-10 14q-56 12-112 0Z','#8f2440')+c(158,42,13,B)+c(154,38,4,M)+s('M146 52 118 80',W,2)+p('M72 66l8-24 12 14 8-22 8 22 12-14 8 24Z',Y)],
+['sonen','j','地球壮年期の終わり','林譲治',1,2530,1265,50,'2034年、水をめぐる争いで揺れる北アフリカ。補給物資を運んでいた紅谷はドローンに襲われ、砂漠をさまよう。彼を救ったのは、身長3メートル、全身を防護服で包んだ謎の存在だった。しかも、地球侵略のための調査をしていると言う。立場の違う三人がそれぞれ異星人と出会い、現実に近い世界が少しずつ変わっていく。','国際情勢とSFの組み合わせに興味がある人','題名は『幼年期の終り』が元ネタ。',Y,c(150,54,24,C)+p('M0 170Q60 130 120 164T200 150V240H0Z','#dc9440')+p('M0 204Q80 176 200 206V240H0Z','#b56a2c')+r(66,72,42,92,W,18)+c(87,66,24,W)+r(72,58,30,16,K,8)+r(68,158,14,44,W)+r(92,158,14,44,W)+c(140,186,7,K)+r(134,192,12,24,K,4)],
+['yukikaze','j','戦闘妖精・雪風(改)','神林長平',1,1034,517,50,'南極に突然現れた通路の先には、未知の惑星フェアリイがあった。そこで正体不明の敵「ジャム」との戦いが続いている。パイロットの深井零に与えられた任務は、味方を見捨ててでも情報を持ち帰ること。人に心を開かない彼が、唯一信じるのは愛機「雪風」。人間と機械、どちらが戦いの主役なのかを冷たく鋭く問う。','戦闘機、AI、孤独な主人公が好きな人','続編があるが、まずはこの1冊から。',B,c(150,56,22,W)+[[20,60,60],[96,96,80],[14,150,50],[130,186,60]].map(([x,y,w])=>r(x,y,w,5,'#7f9bf0')).join('')+p('M34 196 150 74 124 170 104 160 92 196 82 170Z',W)+p('M150 74 82 170l-48 26Z',M)+s('M34 196 10 222',C,6)],
+['organ','j','虐殺器官','伊藤計劃',1,713,550,23,'テロとの戦いを経て、先進国では徹底した個人管理が進み、後進国では内戦と虐殺が急増していた。米軍の特殊部隊員クラヴィスは、行く先々の虐殺の陰に現れる謎の男を追う。彼は何をしたのか。戦場の描写は重く生々しいが、語り手の内省的な声が静かに響く、21世紀の日本SFを代表する一作。','重いテーマにじっくり向き合いたい人','残酷な描写あり。',K,p('M100 40c44 0 66 34 60 72-4 26-22 34-24 58H64c-2-24-20-32-24-58-6-38 16-72 60-72Z',W)+s('M66 92h22l10-24 12 52 12-34 8 14h16',C,6)+r(70,178,60,8,C)+r(76,194,48,8,C)],
+['harmony','j','ハーモニー','伊藤計劃',1,713,523,27,'大きな災いのあと、人々は体内の機械に健康を見守られ、誰もが優しく助け合う社会を築いた。だが、その優しさに息がつまる少女たちがいた。大人になった霧慧トァンは、世界を揺るがす事件のなかに、昔の友人の影を見つける。健康と幸福を突きつめた先には何があるのか。','健康管理アプリが当たり前の今に違和感がある人','自殺の話題を含む。『虐殺器官』を先に読むのがおすすめ。',W,c(74,112,52,P)+c(126,112,52,M)+p('M100 67a52 52 0 0 1 0 90a52 52 0 0 1 0-90Z',C)+r(96,96,8,32,W)+r(84,108,32,8,W)+s('M20 200h50l8-14 10 26 8-12h84',K,4)],
+['tenmei','j','《天冥の標》合本版','小川一水',1,8999,5000,44,'はるか未来の植民星メニー・メニー・シープ。水や電気を握る支配者への反発が高まるなか、恐ろしい病が見つかる。そこから物語は過去へもさかのぼり、宇宙海賊、疫病、信仰、人と異なる者たちとの関わりを通して、人類の長い歴史を描き出す。巻ごとに違う味わいがあり、すべてがつながっていく快感が大きい。','冬休みに大長編へどっぷりつかりたい人','全10巻・17冊をまとめた合本版。','#1c4a5a',sky+[0,1,2,3,4,5,6,7,8,9].map(i=>r(16+i*17,150-Math.abs(4.5-i)*-6-i%3*12,15,120,[C,Y,M,P,W][i%5])).join('')+s('M20 120Q100 40 180 96',W,3)+c(180,96,7,Y)],
+['sugar','j','最高糖度をきみに','詠井晴佳',1,1474,737,50,'不幸な子どもだけが13歳の夏に出会うという、実体のない少女「みあめ」。彼女と過ごした少年少女の報告は70例にのぼる。21歳になった怜は、今も幸せとは言えない毎日を送っていた。そこへ、大人の姿になったみあめが現れる。なぜ自分のところにだけ来たのか。再会の謎と、甘く切ない時間を描く青春SF。','ボーイ・ミーツ・ガールが好きな人','ライトノベルに近い読みやすさ。',P,r(97,130,7,96,W)+c(100,94,52,C)+s('M100 94m0-4a8 8 0 1 1-10 10a20 20 0 1 1 30 8a34 34 0 1 1 4-46',W,6)+[[30,50],[170,40],[24,170],[172,176]].map(([x,y])=>p(`M${x} ${y-9}l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z`,W)).join('')],
+['uuu','j','ウは宇宙ヤバイのウ！〔新版〕','宮澤伊織',1,1045,484,54,'下校中の女子高生・空々梨の目の前で巨大隕石が落ち、人類はあっけなく滅亡。ところが目を覚ますと、そこは衝突の3日前だった。しかも従姉妹によれば、自分は宇宙をまたにかける諜報組織のエージェントらしい。名作SFのパロディと小ネタを休みなく投げ込む、百合風味のドタバタコメディ。','頭を空っぽにして笑いたい人','今回の36作品で割引率が最も高い。',Y,p('M0 200Q100 176 200 200V240H0Z',T)+c(120,78,40,C)+c(108,66,9,D)+c(134,92,7,D)+p('M146 48 196 0h-60L98 44ZM88 56 100 0H60Z','#ff8d4a')+p('M100 136l8 22 24-6-14 20 20 14-24 2 2 24-16-18-16 18 2-24-24-2 20-14-14-20 24 6Z',W)],
+
+['smooth','s','なめらかな世界と、その敵','伴名練',1,792,605,24,'誰もが、いくつもの並行世界を自由に行き来できる世界。つらいことがあれば別の現実へ移ればいい。そんななか、一つの世界に閉じ込められた友人と向き合う少女を描くのが表題作。ほかにも時間の流れが極端に遅くなった新幹線の話など、SFへの愛と若い登場人物の切実さがあふれる短編が並ぶ。','青春小説とSFを両方楽しみたい人','どの短編も独立して読める。表紙は単行本版。',M,[0,1,2,3].map(i=>`<g transform="translate(${i*18} ${i*20})">${r(22,30,92,122,[C,Y,P,W][i],4)}${c(68,74,20,[Y,C,B,T][i])}${p('M22 128q46-26 92 0v24H22Z',[D,T,K,M][i])}</g>`).join('')],
+['human','s','人間たちの話','柞刈湯葉',1,990,495,50,'雪に覆われた日本を旅する二人、監視されることを楽しむ社会、どんな異星人の客にも一杯を出す宇宙のラーメン屋。突飛な設定なのに、そこで暮らす人の悩みや言い分は妙に身近でおかしい。表題作は、地球外生命の発見をめぐる研究者の、静かな家族の話でもある。乾いたユーモアが効いた6編。','くすっと笑えるSFが読みたい人','ラーメン好きにもどうぞ。',K,sky+p('M30 128h140q-6 62-46 72H76q-40-10-46-72Z',C)+p('M22 118h156v12H22Z',W)+s('M52 116q8-16 18 0t18 0 18 0 18 0 18 0',Y,6)+c(128,106,13,W)+c(128,106,6,P)+s('M150 112 186 52M138 112l34-68','#c98a4a',5)+s('M70 84q-10-14 0-26t0-24M96 84q-10-14 0-26',W,4)],
+['uso','s','嘘と正典','小川哲',1,1210,605,50,'過去へ行ったと言い張る奇術師の舞台は、本物か、それとも仕掛けか。冷戦下のモスクワで、歴史を変えかねない秘密に触れたCIA職員はどう動くのか。時間、歴史、父と子といった題材を、手品のような語り口で見せる短編集。理屈の面白さと、最後に残る苦みのバランスがいい。','歴史のもしも、手品やトリックが好きな人','『火星の女王』の著者の短編を試すのにも向く。',D,p('M60 60h80v76H60Z',K)+r(40,130,120,14,K,5)+r(60,112,80,14,C)+c(100,186,30,W)+s('M100 168v18l14 8',K,5)+s('M100 52q-30-22-10-34M100 52q24-18 44-14M100 52q0-20 14-30',Y,4)+c(90,18,4,W)+c(146,38,4,M)+c(114,22,4,P)],
+['setlist','s','走馬灯のセトリは考えておいて','柴田勝家',1,924,462,50,'神社の伝統行事「福男選び」がVR空間へ移り、個性的なアバターが入り乱れる競技になっていく。地球滅亡後の東京で、宇宙人がのんびり暮らす。ありえない仏像をめぐる論文風の一編もある。信仰や風習と最新技術をまぜ合わせた6編で、表題作は、人生の最後とバーチャルアイドルをめぐる物語。','VTuberや推し活、民俗学に興味がある人','死を題材にするが、手ざわりは温かい。',B,p('M100 26 20 240h160Z','#5f82ee')+p('M100 26 62 240h76Z','#91aafa')+r(20,196,160,44,K)+r(94,104,12,60,W,6)+c(100,92,20,W)+s('M82 88h36M84 98h32',B,2)+[[30,40,C],[170,52,Y],[26,120,P],[172,128,M]].map(([x,y,f])=>r(x-4,y-14,8,28,f,4)).join('')],
+
+['din','f','記銘師ディンの事件録 木に殺された男','ロバート・ジャクソン・ベネット',1,3960,1980,50,'帝国の辺境にある豪邸で、高位の将校が死んだ。原因は、体の中から突然生えた一本の木。異常な事件に挑むのは、頭は切れるが人づき合いに難のある捜査官アナと、見聞きしたものをすべて記憶できるよう改造された新米助手ディン。奇妙な生き物の力で成り立つ世界の作り込みと、王道の推理を同時に楽しめる。','ホームズとワトスンのようなコンビが好きな人','原題は The Tainted Cup。シリーズの1作目。','#dfe8c8',p('M92 214q6-60-2-100l-30-34 6-6 28 24 2-48h10l2 44 30-26 6 6-34 38q-8 50 4 102Z','#5b3a2c')+[[52,72,24],[86,42,28],[128,44,26],[156,72,22],[70,100,16]].map(([x,y,q])=>c(x,y,q,'#4b8a55')).join('')+c(118,72,9,C)+c(66,56,7,C)+p('M36 214h128v12H36Z',K)],
+['raven','f','ウィッチャー カラスの十字路','アンドレイ・サプコフスキ',1,1980,990,50,'怪物退治を仕事にする「ウィッチャー」として、砦を出たばかりの若きゲラルト。まだ経験も浅く、世間のことも知らない彼は、最初の旅でさっそく厄介ごとに巻き込まれる。人々に頼られながら嫌われもする稼業のつらさを、彼はどう学んでいくのか。のちの名うての狩人の、始まりの物語。','ゲーム版やドラマ版を楽しんだ人','前日譚なので、シリーズを読んでいなくても入りやすい。','#b9c4cc',c(146,56,24,W)+p('M0 190Q100 160 200 190V240H0Z',K)+r(94,86,10,130,'#5b3a2c')+p('M52 96h76l14 9-14 9H52ZM146 126H74l-14 9 14 9h72Z','#7b4b3a')+p('M78 84q2-26 28-30 6-12 18-8l12 6-12 4q0 24-28 28l-28 12Z',K)+s('M20 60q8-10 14 0 6-10 14 0M36 34q6-8 11 0 5-8 11 0',K,3)],
+['shadwell','f','シャーロック・ホームズとシャドウェルの影','ジェイムズ・ラヴグローヴ',1,1705,853,50,'1880年、アフガニスタンから傷ついて帰国したワトスンは、シャーロック・ホームズと出会う。ロンドンのシャドウェル地区では、数日前まで元気だった人が、何週間も飢えたような姿で死ぬ事件が続いていた。理性の名探偵が、理屈の通じない暗がりへ足を踏み入れていく。原典らしい語りとクトゥルー神話の怖さを重ねた異色作。','ホームズ好き、クトゥルー神話が気になる人','「クトゥルー・ケースブック」三部作の1作目。',T,p('M0 0h200v240H0Z','#0b4a4c')+r(95,84,10,140,K)+p('M80 84h40l-8-40H88Z',Y)+p('M76 84h48v8H76ZM84 44l16-14 16 14Z',K)+[70,130,190].map((y,i)=>s(`M0 ${y+30}q50-24 100 0t100 0`,i%2?'#3d8a85':'#5fa79e',9)).join('')+s('M200 236q-70 6-54-50 6-24 26-14 12 10-4 18',K,10)],
+['golem','f','土人形と動死体','円城塔',1,2200,1100,50,'魔術で栄える世界で、支配者である大魔術師が、魔法を使えない弟子のために「すべての魔術を消す」と言い出した。そこから始まる騒動を軸に、折りたたまれた世界の地理や、リザードマン連続殺人の推理など15編が連なる。魂や意識とは何かを、ファンタジーの道具立てで大まじめに考える、ひねりの効いた連作。','理屈っぽい冗談や言葉遊びが好きな人','すらすら読むより、考えながら楽しむタイプ。','#e3c9a8',r(60,86,80,92,'#a5683f',16)+r(70,38,60,52,'#b87a4d',12)+r(34,94,24,72,'#b87a4d',12)+r(142,94,24,72,'#b87a4d',12)+r(68,172,26,46,'#a5683f',8)+r(106,172,26,46,'#a5683f',8)+c(88,62,6,M)+c(112,62,6,M)+s('M100 110l22 36H78Z',M,5)+r(20,216,160,8,K)],
+['quick','f','クイックシルバー 上・下','キャリー・ハート',2,3190,1595,50,'灼熱の砂漠の街で盗みを働いて生きるセイリスには、誰にも言えない力があった。あるとき彼女は、閉ざされていた異世界への門を開いてしまい、氷と雪の国へ連れ去られる。そこにいたのは、伝説のはずの妖精たちと、秘密だらけの戦士。軽口の応酬、危険な戦い、敵どうしから始まる恋を一気に読ませる。','恋愛もファンタジーもたっぷり欲しい人','過激な描写があり、原書は17歳以上向け。シリーズの1作目。','#cfe6f2',p('M0 240V150l40-50 30 40 40-70 44 64 26-30 20 26v110Z',B)+p('M110 70l-18 32 14 8 8-10 12 10 6-10Z',W)+p('M100 30q26 36 26 58a26 26 0 0 1-52 0q0-22 26-58Z','#8d99aa')+p('M88 84a12 12 0 0 0 10 20q-14-4-10-20Z',W)+p('M0 218Q100 196 200 218V240H0Z',W)],
+['wing','f','フォース・ウィング2 鉄炎の竜たち 上・下','レベッカ・ヤロス',2,2420,1210,50,'竜の乗り手を育てる軍事大学を舞台にした、恋と戦いのシリーズ第2作。体の弱さを知恵と意地で補ってきたヴァイオレットに、2年目はさらに厳しい訓練と、簡単には明かせない秘密がのしかかる。学園ものの楽しさ、竜とのきずな、緊張感のある恋愛が一度に味わえる。','学園もの、竜、恋愛ファンタジーが好きな人','続編なので、必ず1作目から。1作目は記事の一覧に載っていない。',D,c(140,60,30,Y)+p('M100 120Q60 40 10 60q22 14 22 44 16-8 28 4 10-6 18 8ZM100 120q34-72 90-62-24 14-24 46-16-10-28 2-10-8-18 8Z',K)+p('M92 108q8-26 24-34l2 14 12 4-16 12q4 50-14 86-14-40-8-82Z',C)+p('M0 206q50-24 100-4t100-6v44H0Z',K)]
+];
+// 表紙はファイルに保存せず、開いたときに Google ブックスから読み込む
+const V={"hailmary": "jI2o0QEACAAJ", "santai1": "QW_xEAAAQBAJ", "santai2": "a5-M0AEACAAJ", "santai3": "DKoNEQAAQBAJ", "santai0": "Cr1NEQAAQBAJ", "antimeme": "mwryEQAAQBAJ", "carl": "G9jCEQAAQBAJ", "redwoman": "n-e-EAAAQBAJ", "sheep": "91FOxbDWDXgC", "summer": "SHQLEAAAQBAJ", "foundation": "D1ZNBwAAQBAJ", "irobot": "c87hAAAACAAJ", "caves": "ZU5NBwAAQBAJ", "sun": "Bj4tCwAAQBAJ", "nightfall": "MFVNBwAAQBAJ", "sally": "UFNNBwAAQBAJ", "mybody": "y8_jEQAAQBAJ", "mars": "6j2PEQAAQBAJ", "sonen": "UCWuEQAAQBAJ", "yukikaze": "OuBNBwAAQBAJ", "harmony": "9vSo0gEACAAJ", "tenmei": "JEHcDwAAQBAJ", "sugar": "qlbL0QEACAAJ", "uuu": "fb4M0AEACAAJ", "smooth": "8p8jyQEACAAJ", "human": "0xrWDwAAQBAJ", "uso": "b-V3EAAAQBAJ", "setlist": "tvaaEAAAQBAJ", "din": "2NHHEQAAQBAJ", "raven": "0wCIEQAAQBAJ", "shadwell": "GUs4zwEACAAJ", "golem": "PA7Z0QEACAAJ", "quick": "prqYEQAAQBAJ", "wing": "GDVUEQAAQBAJ", "organ": "wPDPoQEACAAJ"};
+const $=i=>document.getElementById(i),yen=n=>n.toLocaleString('ja-JP')+'円';
+let g='all';
+const keep={get(){try{return JSON.parse(localStorage.getItem('sfguide')||'{}')}catch(e){return{}}},set(){try{localStorage.setItem('sfguide',JSON.stringify({g,o:$('sort').value}))}catch(e){}}};
+const card=b=>{const[id,,t,a,v,was,now,off,tx,who,note,bg,art]=b;
+const pic=`<svg class="${V[id]?'alt':'art'}" viewBox="0 0 200 240" role="img" aria-label="「${t}」のイメージ画"><rect width="200" height="240" fill="${bg}"/>${art}</svg>`;
+return `<article id="${id}">${V[id]?`<a class="art" target="_blank" rel="noopener" href="https://books.google.co.jp/books?id=${V[id]}">${pic}<img alt="「${t}」の表紙（Google ブックスで見る）" loading="lazy" src="https://books.google.com/books/content?id=${V[id]}&printsec=frontcover&img=1&zoom=1"></a>`:pic}
+<div class="hd"><h3>${t}</h3><div class="by">${a}</div></div>
+<div class="tx"><p>${tx}</p><p class="for">${who}に</p><p class="note">${note}</p>
+<div class="pr"><b>${yen(now*v)}</b><span>${v>1?`2冊合計（各${yen(now)}）・`:''}通常${yen(was*v)}・${off}%引き</span></div>
+<a class="buy" target="_blank" rel="noopener" href="https://www.amazon.co.jp/s?i=digital-text&k=${encodeURIComponent(t.replace(/ 上・下$/,'')+' '+a)}">Amazonで探す</a></div></article>`};
+const draw=()=>{const q=$('q').value.trim().toLowerCase(),o=$('sort').value;
+let l=L.filter(b=>(g=='all'||b[1]==g)&&(!q||[b[2],b[3],b[8],b[9],b[10]].join(' ').toLowerCase().includes(q)));
+if(o=='p')l=[...l].sort((x,y)=>x[6]*x[4]-y[6]*y[4]);if(o=='o')l=[...l].sort((x,y)=>y[7]-x[7]);
+$('n').textContent=l.length+'作品';
+$('list').innerHTML=!l.length?'<p class="none">合う作品がありません。言葉を短くするか、ジャンルを「すべて」に戻してください。</p>':o!='g'?`<div class="grid">${l.map(card).join('')}</div>`:Object.keys(cat).map(k=>{const m=l.filter(b=>b[1]==k);return m.length?`<section><h2>${cat[k][0]}</h2><p class="lead">${cat[k][1]}</p><div class="grid">${m.map(card).join('')}</div></section>`:''}).join('');
+document.querySelectorAll('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==g))};
+$('list').addEventListener('error',e=>{if(e.target.tagName=='IMG')e.target.parentNode.classList.add('ng')},true);
+$('cats').innerHTML=[['all','すべて'],...Object.entries(cat).map(([k,v])=>[k,v[0]])].map(([k,v])=>`<button data-g="${k}" id="c-${k}">${v}</button>`).join('');
+const k0=keep.get();if(cat[k0.g])g=k0.g;if(/^[gpo]$/.test(k0.o||''))$('sort').value=k0.o;
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b){g=b.dataset.g;draw();keep.set()}};
+$('q').oninput=draw;$('sort').onchange=()=>{draw();keep.set()};
+document.querySelector('.start').onclick=e=>{const a=e.target.closest('a');if(a){g='all';$('q').value='';draw()}};
+let x=70,h='';[...L,...L].forEach((b,i)=>{if(x>1170)return;const w=16+(i*7)%17,H=56+(i*37)%83,f=[W,K,M,'#ffd977',P,T,D][i%7];h+=r(x,308-H,w,H,f)+r(x+w*.68,308-H,w*.32,H,'#24133126')+r(x+3,320-H,w-6,4,f==W||f==M||f==P||f=='#ffd977'?C:W);x+=w+(i%9==8?26:1)});
+$('spines').innerHTML=h;
+$('src').innerHTML=[['電ファミニコゲーマー（セール記事）','https://news.denfaminicogamer.jp/news/261214n'],['ダ・ヴィンチWeb（マイボディ・オン・ザ・ムーン）','https://ddnavi.com/article/1405104/a/'],['文春オンライン（火星の女王）','https://bunshun.jp/articles/-/83124'],['リアルサウンド ブック（地球壮年期の終わり）','https://realsound.jp/book/2026/02/post-2298349.html'],['紀伊國屋書店（土人形と動死体）','https://www.kinokuniya.co.jp/f/dsg-01-9784152105097'],['紀伊國屋書店（最高糖度をきみに）','https://www.kinokuniya.co.jp/f/dsg-01-9784150316150'],['VG+（人間たちの話）','https://virtualgorillaplus.com/nobel/ningen-tachi-no-hanashi/'],['ホンシェルジュ（走馬灯のセトリは考えておいて、ネタバレあり）','https://honcierge.jp/articles/shelf_story/12217'],['Penguin Books（反ミーム部門は存在しない）','https://penguin.co.uk/books/469498/there-is-no-antimemetics-division-by-qntm/9781529953176'],['Penguin Random House（シャドウェルの影）','https://www.penguinrandomhouse.com/books/531035/sherlock-holmes-and-the-shadwell-shadows-by-james-lovegrove/ebook'],['Hachette（クイックシルバー）','https://www.hachette.co.uk/titles/callie-hart/quicksilver/9781399745437/']].map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('');
+draw();
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body>
+</html>
